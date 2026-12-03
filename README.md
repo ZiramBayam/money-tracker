@@ -1,5 +1,5 @@
 # DompetKu
 
-Pencatat pengeluaran sederhana berbasis HTML, CSS, dan JavaScript. Masukkan kategori, nominal, dan tanggal, lalu lihat daftar transaksi beserta totalnya. Kamu bisa menghapus transaksi dari tabel.
+A simple expense tracker built with HTML, CSS, and JavaScript. Add an expense with a category, amount, and date. The table shows each expense and the total, and you can delete individual entries.
 
-Buka [index.html](index.html) di browser. Transaksi tersimpan selama halaman terbuka dan direset saat dimuat ulang.
+Open [index.html](index.html) in a browser. Reloading the page clears the entries.
